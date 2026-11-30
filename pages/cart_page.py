@@ -19,6 +19,7 @@ class CartPage(BasePage):
     RUTA = "/cart.html"
 
     # --- Localizadores ---
+    LISTA_CARRITO = (By.CLASS_NAME, "cart_list")
     ITEMS = (By.CLASS_NAME, "cart_item")
     NOMBRE_ITEM = (By.CLASS_NAME, "inventory_item_name")
     PRECIO_ITEM = (By.CLASS_NAME, "inventory_item_price")
@@ -29,6 +30,9 @@ class CartPage(BasePage):
     def obtener_items(self):
         """Devuelve los ítems del carrito (lista vacía si no hay ninguno, sin lanzar error)."""
         self.esperar_url()
+        # Esperamos a que la lista del carrito esté dibujada (visible aunque no tenga ítems);
+        # sin esto, find_elements puede ejecutarse antes del render y devolver [].
+        self.encontrar(self.LISTA_CARRITO)
         return self.driver.find_elements(*self.ITEMS)
 
     def obtener_nombres_items(self):

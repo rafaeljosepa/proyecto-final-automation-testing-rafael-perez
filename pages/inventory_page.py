@@ -4,6 +4,7 @@ Page Object del catálogo de productos (página de inventario).
 """
 import logging
 
+from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
 
@@ -37,7 +38,12 @@ class InventoryPage(BasePage):
     def esta_cargada(self):
         """Espera la URL del inventario y confirma que el encabezado sea visible."""
         self.esperar_url()
-        return self.esta_visible(self.ENCABEZADO)
+        try:
+            # Espera explícita: la URL cambia antes de que React termine de dibujar la página
+            self.encontrar(self.ENCABEZADO)
+            return True
+        except TimeoutException:
+            return False
 
     def obtener_encabezado(self):
         return self.obtener_texto(self.ENCABEZADO)
