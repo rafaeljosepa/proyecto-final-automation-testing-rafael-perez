@@ -1,14 +1,145 @@
-2026-10-08 17:07:17 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:18 [INFO] test_carrito: Producto agregado al carrito: Sauce Labs Backpack
-2026-10-08 17:07:18 [INFO] test_carrito: Navegación al carrito exitosa
-2026-10-08 17:07:18 [INFO] test_carrito: Agregado: Sauce Labs Backpack | En carrito: Sauce Labs Backpack
-2026-10-08 17:07:21 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:24 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:24 [INFO] test_catalogo: Primer producto: Sauce Labs Backpack - Precio: $29.99
-2026-10-08 17:07:27 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:31 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:31 [INFO] test_login: Login exitoso. URL actual: https://www.saucedemo.com/inventory.html
-2026-10-08 17:07:34 [INFO] utils.helpers: Iniciando sesión con el usuario: locked_out_user
-2026-10-08 17:07:35 [INFO] test_login: Mensaje de error mostrado: Epic sadface: Sorry, this user has been locked out.
-2026-10-08 17:07:37 [INFO] utils.helpers: Iniciando sesión con el usuario: standard_user
-2026-10-08 17:07:38 [INFO] test_login: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-11-29 21:47:25 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts 
+2026-11-29 21:47:25 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts (0.411s)
+2026-11-29 21:47:25 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/1 
+2026-11-29 21:47:25 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/1 (0.011s)
+2026-11-29 21:47:25 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/50 
+2026-11-29 21:47:25 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/50 (0.013s)
+2026-11-29 21:47:25 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/100 
+2026-11-29 21:47:25 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/100 (0.013s)
+2026-11-29 21:47:25 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts {'userId': 1}
+2026-11-29 21:47:25 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts (0.016s)
+2026-11-29 21:47:25 [INFO] utils.api_client: --> POST https://jsonplaceholder.typicode.com/posts {'title': 'Framework de automatización', 'body': 'Post creado desde Pytest + Requests', 'userId': 1}
+2026-11-29 21:47:26 [INFO] utils.api_client: <-- 201 POST https://jsonplaceholder.typicode.com/posts (0.516s)
+2026-11-29 21:47:26 [INFO] test_posts_api: Post creado con id 101
+2026-11-29 21:47:26 [INFO] utils.api_client: --> PUT https://jsonplaceholder.typicode.com/posts/1 {'id': 1, 'title': 'Título actualizado por el test', 'body': 'Contenido actualizado con PUT', 'userId': 1}
+2026-11-29 21:47:26 [INFO] utils.api_client: <-- 200 PUT https://jsonplaceholder.typicode.com/posts/1 (0.506s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> DELETE https://jsonplaceholder.typicode.com/posts/1 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 DELETE https://jsonplaceholder.typicode.com/posts/1 (0.156s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/0 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 404 GET https://jsonplaceholder.typicode.com/posts/0 (0.010s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/101 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 404 GET https://jsonplaceholder.typicode.com/posts/101 (0.009s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/9999 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 404 GET https://jsonplaceholder.typicode.com/posts/9999 (0.016s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/1 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/1 (0.008s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/1 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/1 (0.010s)
+2026-11-29 21:47:27 [INFO] test_posts_api: El post 1 pertenece al usuario 1
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/users/1 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/users/1 (0.012s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> GET https://jsonplaceholder.typicode.com/posts/1/comments 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 GET https://jsonplaceholder.typicode.com/posts/1/comments (0.013s)
+2026-11-29 21:47:27 [INFO] test_posts_api: Autor: Leanne Graham | Comentarios del post: 5
+2026-11-29 21:47:27 [INFO] utils.api_client: --> POST https://jsonplaceholder.typicode.com/posts {'title': 'Framework de automatización', 'body': 'Post creado desde Pytest + Requests', 'userId': 1}
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 201 POST https://jsonplaceholder.typicode.com/posts (0.154s)
+2026-11-29 21:47:27 [INFO] utils.api_client: --> DELETE https://jsonplaceholder.typicode.com/posts/101 
+2026-11-29 21:47:27 [INFO] utils.api_client: <-- 200 DELETE https://jsonplaceholder.typicode.com/posts/101 (0.157s)
+2026-11-29 21:47:28 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:28 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:29 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:47:32 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:33 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:33 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:34 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:47:36 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:37 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:38 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:39 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bike Light
+2026-11-29 21:47:39 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bolt T-Shirt
+2026-11-29 21:47:42 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:43 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:43 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:44 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Fleece Jacket
+2026-11-29 21:47:44 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Onesie
+2026-11-29 21:47:45 [INFO] pages.inventory_page: Producto agregado al carrito: Test.allTheThings() T-Shirt (Red)
+2026-11-29 21:47:47 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:48 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:48 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:49 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:47:50 [INFO] pages.cart_page: Producto eliminado del carrito: Sauce Labs Backpack
+2026-11-29 21:47:52 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:53 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:54 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:57 [INFO] conftest: Navegador cerrado
+2026-11-29 21:47:57 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:47:58 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:47:59 [INFO] test_catalogo: Primer producto: Sauce Labs Backpack - Precio: $29.99
+2026-11-29 21:48:01 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:02 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:02 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:05 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:06 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:06 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:07 [INFO] pages.inventory_page: Ordenando productos por: az
+2026-11-29 21:48:07 [INFO] test_catalogo: Orden 'az' -> ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']
+2026-11-29 21:48:09 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:10 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:11 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:11 [INFO] pages.inventory_page: Ordenando productos por: za
+2026-11-29 21:48:12 [INFO] test_catalogo: Orden 'za' -> ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+2026-11-29 21:48:14 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:15 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:15 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:16 [INFO] pages.inventory_page: Ordenando productos por: lohi
+2026-11-29 21:48:16 [INFO] test_catalogo: Orden 'lohi' -> [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-11-29 21:48:18 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:19 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:19 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:20 [INFO] pages.inventory_page: Ordenando productos por: hilo
+2026-11-29 21:48:20 [INFO] test_catalogo: Orden 'hilo' -> [49.99, 29.99, 15.99, 15.99, 9.99, 7.99]
+2026-11-29 21:48:23 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:24 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:24 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:25 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:48:25 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bike Light
+2026-11-29 21:48:26 [INFO] pages.checkout_page: Datos de checkout -> nombre: 'Rafael', apellido: 'Perez', CP: '1406'
+2026-11-29 21:48:26 [INFO] test_checkout: Subtotal: $39.98 | Impuesto: $3.2 | Total: $43.18
+2026-11-29 21:48:26 [INFO] pages.checkout_page: Compra finalizada
+2026-11-29 21:48:26 [INFO] pages.checkout_page: Mensaje de confirmación: Thank you for your order!
+2026-11-29 21:48:29 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:29 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:30 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:31 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:48:31 [INFO] pages.checkout_page: Datos de checkout -> nombre: '', apellido: 'Perez', CP: '1406'
+2026-11-29 21:48:32 [INFO] pages.checkout_page: Mensaje de error en checkout: Error: First Name is required
+2026-11-29 21:48:34 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:35 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:36 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:36 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:48:37 [INFO] pages.checkout_page: Datos de checkout -> nombre: 'Rafael', apellido: '', CP: '1406'
+2026-11-29 21:48:38 [INFO] pages.checkout_page: Mensaje de error en checkout: Error: Last Name is required
+2026-11-29 21:48:40 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:41 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:41 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:42 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:48:43 [INFO] pages.checkout_page: Datos de checkout -> nombre: 'Rafael', apellido: 'Perez', CP: ''
+2026-11-29 21:48:43 [INFO] pages.checkout_page: Mensaje de error en checkout: Error: Postal Code is required
+2026-11-29 21:48:46 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:47 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:47 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:50 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:51 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:51 [INFO] pages.login_page: Iniciando sesión con el usuario: 'locked_out_user'
+2026-11-29 21:48:52 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Sorry, this user has been locked out.
+2026-11-29 21:48:54 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:55 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:55 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:56 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-11-29 21:48:58 [INFO] conftest: Navegador cerrado
+2026-11-29 21:48:59 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:59 [INFO] pages.login_page: Iniciando sesión con el usuario: 'usuario_falso'
+2026-11-29 21:49:00 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-11-29 21:49:02 [INFO] conftest: Navegador cerrado
+2026-11-29 21:49:03 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:49:03 [INFO] pages.login_page: Iniciando sesión con el usuario: ''
+2026-11-29 21:49:04 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username is required
+2026-11-29 21:49:06 [INFO] conftest: Navegador cerrado
+2026-11-29 21:49:07 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:49:07 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:49:08 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Password is required
+2026-11-29 21:49:10 [INFO] conftest: Navegador cerrado
+2026-11-29 21:49:11 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:49:11 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:49:13 [INFO] pages.inventory_page: Sesión cerrada desde el menú lateral
+2026-11-29 21:49:15 [INFO] conftest: Navegador cerrado
