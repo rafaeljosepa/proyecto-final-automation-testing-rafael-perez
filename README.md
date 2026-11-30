@@ -161,9 +161,13 @@ Cuando un test de UI falla, se guarda automáticamente una captura con el **nomb
 Registra los pasos clave con fecha, hora, nivel y origen: usuario con el que se inicia sesión (**nunca la contraseña**), productos agregados, totales del checkout, cada petición HTTP con su código de estado y duración, y la ruta de cada captura. Es el primer lugar donde mirar para depurar un fallo.
 
 ```
-2026-11-27 21:30:12 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
-2026-11-27 21:30:14 [INFO] tests.ui.test_checkout: Subtotal: $39.98 | Impuesto: $3.2 | Total: $43.18
-2026-11-27 21:30:20 [INFO] utils.api_client: <-- 201 POST https://jsonplaceholder.typicode.com/posts (0.215s)
+2026-11-29 21:47:26 [INFO] utils.api_client: --> POST https://jsonplaceholder.typicode.com/posts {'title': 'Framework de automatización', 'body': 'Post creado desde Pytest + Requests', 'userId': 1}
+2026-11-29 21:47:26 [INFO] utils.api_client: <-- 201 POST https://jsonplaceholder.typicode.com/posts (0.516s)
+2026-11-29 21:48:24 [INFO] conftest: Navegador iniciado (headless=False)
+2026-11-29 21:48:24 [INFO] pages.login_page: Iniciando sesión con el usuario: 'standard_user'
+2026-11-29 21:48:25 [INFO] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-11-29 21:48:26 [INFO] test_checkout: Subtotal: $39.98 | Impuesto: $3.2 | Total: $43.18
+2026-11-29 21:48:26 [INFO] pages.checkout_page: Mensaje de confirmación: Thank you for your order!
 ```
 
 ## 💡 Buenas prácticas aplicadas
